@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clima Glass</string>
+    <string name="app_name_dev">Clima Glass Dev</string>
+    <string name="app_name_staging">Clima Glass Staging</string>
+</resources>
